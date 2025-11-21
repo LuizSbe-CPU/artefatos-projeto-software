@@ -1,0 +1,21 @@
+ARTEFATO DE TESTE - REPOSITORIO DE GESTAO DE CONFIGURACAO
+
+Este arquivo foi criado como parte da atividade de gerenciamento de artefatos em repositorio de configuracao.
+
+Objectivo: Demonstrar a criacao e organizacao de artefatos de projeto de software utilizando ferramentas de gestao de configuracao.
+
+Conteudo:
+- Requisitos de software
+- Documentacao de projeto
+- Diagramas e designs
+- Codigos-fonte
+- Testes
+
+Beneficios da Gestao de Configuracao:
+1. Controle centralizado de artefatos
+2. Rastreabilidade de mudancas
+3. Colaboracao eficiente entre equipes
+4. Conformidade com governanca IT (ITIL, COBIT)
+5. Sustentabilidade (ESG)
+
+Data de criacao: 21/11/2025
